@@ -57,7 +57,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // 성별에 따른 가짜 결과 데이터 (데모 이미지 및 관상학 텍스트 5줄 이내)
         if (isBoy) {
-            resultImg.src = 'https://images.unsplash.com/photo-1519689680058-324335c77eba?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80'; // 데모 남자 아기 사진
+            // 귀여운 남자 아기 일러스트/캐리커쳐 스타일 데모 이미지
+            resultImg.src = 'https://cdn.pixabay.com/photo/2017/01/31/19/07/avatar-2026510_1280.png'; 
             physiognomyDesc.innerHTML = `
                 <p>1. <strong>[성격]</strong> 눈썹이 짙고 이마가 훤칠하여 호기심이 많고 리더십이 뛰어날 상입니다.</p>
                 <p>2. <strong>[성격]</strong> 입꼬리가 살짝 올라가 주변 사람들에게 항상 긍정적인 에너지를 줍니다.</p>
@@ -66,7 +67,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 <p>5. <strong>[총평]</strong> 부모님의 둥근 얼굴형을 닮아 인덕이 많고 평생 주변의 귀인으로부터 도움을 받을 사주입니다.</p>
             `;
         } else {
-            resultImg.src = 'https://images.unsplash.com/photo-1519689531536-e6963e639209?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80'; // 데모 여자 아기 사진
+            // 귀여운 여자 아기 일러스트/캐리커쳐 스타일 데모 이미지
+            resultImg.src = 'https://cdn.pixabay.com/photo/2014/04/03/10/32/user-310807_1280.png';
             physiognomyDesc.innerHTML = `
                 <p>1. <strong>[성격]</strong> 눈망울이 크고 맑아 감수성이 매우 풍부하고 타인에 대한 공감 능력이 뛰어납니다.</p>
                 <p>2. <strong>[성격]</strong> 코끝이 둥글고 예뻐서 예술적인 감각을 지녔으며 매사에 꼼꼼한 성격입니다.</p>
